@@ -5,8 +5,8 @@
     "blocked": false,
     "host": "github",
     "repo": "SysAdminDoc/HushGram",
-    "stable": "v0.0.26",
-    "stable_date": "2026-12-15T11:57:34Z"
+    "stable": "v0.0.27",
+    "stable_date": "2026-12-26T05:43:08Z"
   },
   "kveld9/kveld-morphe-patches": {
     "beta": "v2.12.0-experimental.5",
